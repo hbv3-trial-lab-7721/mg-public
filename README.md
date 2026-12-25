@@ -1,0 +1,2 @@
+# mg-public
+lab: public
