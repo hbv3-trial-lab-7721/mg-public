@@ -1,2 +1,2 @@
 # mg-public
-lab: public
+lab repository, small readme edit by the owner
