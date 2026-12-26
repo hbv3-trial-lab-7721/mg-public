@@ -4,3 +4,4 @@
 
 - first entry
 - new feature, not released
+- second feature
