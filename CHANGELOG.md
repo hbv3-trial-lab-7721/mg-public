@@ -3,3 +3,4 @@
 ## Unreleased
 
 - first entry
+- unreleased feature
