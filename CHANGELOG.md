@@ -3,5 +3,4 @@
 ## Unreleased
 
 - first entry
-- new feature, not released
-- second feature
+- work in progress
